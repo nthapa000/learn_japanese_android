@@ -1,0 +1,22 @@
+{
+  "name": "n5-android",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "web": "pnpm -C web install --frozen-lockfile && pnpm -C web build && node trim.js",
+    "sync": "pnpm web && cap sync android",
+    "check": "node check.js",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  }
+}
