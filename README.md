@@ -5,11 +5,12 @@ Lessons, review and scenes are written once, in the web repository, which is the
 
 ## Try it on a phone
 
-1. Open the Actions tab, pick the newest green `apk` run and download `n5-debug-apk`.
+1. Signed in to GitHub, open the Actions tab, pick the newest green `apk` run and download `n5-debug-apk` (kept for 14 days).
 2. Unzip it, copy `app-debug.apk` to the phone and open it.
 3. Allow installing from that source when the phone asks.
 
-This is a test build. It is not signed for the Play Store.
+This is a test build. It is not signed for the Play Store. Each build is signed with a new key, so remove the old
+app before installing a newer one. That clears progress: save it first from Settings.
 
 ## Build it yourself
 
