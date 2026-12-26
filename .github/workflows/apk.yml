@@ -15,6 +15,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: true
+          fetch-depth: 0
+      - name: Commits carry only the owner's name
+        if: github.event_name == 'pull_request'
+        run: sh web/tools/credit.sh "origin/${{ github.base_ref }}..HEAD"
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
